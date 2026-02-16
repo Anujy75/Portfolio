@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anuj Singh | Software Developer</title>
+  <meta name="description" content="Anuj Singh – Software Developer Intern at Infosys | Java, Python, React, Backend & Data Analytics" />
+
+  <style>
+    :root {
+      --primary: #0f172a;        /* Dark Navy */
+      --secondary: #2563eb;      /* Professional Blue */
+      --accent: #22c55e;         /* Soft Green */
+      --bg: #f8fafc;             /* Light Gray */
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background: linear-gradient(135deg, var(--primary), #020617);
+      color: #fff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.7rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 0.6rem;
+      font-size: 1.15rem;
+      color: #e5e7eb;
+    }
+
+    .hero-btns {
+      margin-top: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.4rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      margin: 0.3rem;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: #1d4ed8; }
+
+    .btn-outline {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+
+    .btn-outline:hover { background: #fff; color: var(--primary); }
+
+    /* ---------- NAV ---------- */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #020617;
+      padding: 0.8rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin: 0 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: var(--accent); }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 4rem 1.5rem;
+    }
+
+    section h2 {
+      font-size: 1.9rem;
+      margin-bottom: 1.8rem;
+      color: var(--primary);
+      border-left: 5px solid var(--secondary);
+      padding-left: 0.6rem;
+    }
+
+    /* ---------- CARDS ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 0.6rem;
+      color: var(--secondary);
+    }
+
+    .muted { color: var(--muted); font-size: 0.9rem; }
+
+    /* ---------- SKILLS ---------- */
+    .skill-tag {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e3a8a;
+      padding: 0.3rem 0.6rem;
+      margin: 0.25rem;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #020617;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+
+    /* ---------- ANIMATION ---------- */
+    .reveal { opacity: 0; transform: translateY(30px); transition: 0.8s ease; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+
+    @media(max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Anuj Singh</h1>
+  <p>Software Developer Intern @ Infosys | Java • Python • React • Backend</p>
+  <div class="hero-btns">
+    <a href="#contact" class="btn btn-primary">Hire Me</a>
+    <a href="https://drive.google.com/file/d/1RQubMD3Ya4qr4ZlNhpuWPv0ECx5fUao_/view?usp=sharing" target="_blank" class="btn btn-outline">Download Resume</a>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="reveal">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science Engineer and Software Developer Intern at Infosys with hands-on experience in
+    enterprise-level application development. I specialize in Java and backend technologies, along with
+    modern frontend frameworks like React and Next.js. I enjoy solving real-world problems, building scalable
+    systems, and continuously improving performance and usability.
+  </p>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>Technical Skills</h2>
+  <div class="card">
+    <p><strong>Languages:</strong><br>
+      <span class="skill-tag">Java</span><span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span><span class="skill-tag">TypeScript</span></p>
+    <p><strong>Frontend:</strong><br>
+      <span class="skill-tag">HTML</span><span class="skill-tag">CSS</span><span class="skill-tag">React.js</span><span class="skill-tag">Next.js</span></p>
+    <p><strong>Backend:</strong><br>
+      <span class="skill-tag">Node.js</span><span class="skill-tag">Express</span><span class="skill-tag">Django</span><span class="skill-tag">Flask</span><span class="skill-tag">Spring Boot</span></p>
+    <p><strong>Databases:</strong><br>
+      <span class="skill-tag">MySQL</span><span class="skill-tag">MongoDB</span><span class="skill-tag">SQLite</span><span class="skill-tag">Firebase</span></p>
+    <p><strong>Tools & Libraries:</strong><br>
+      <span class="skill-tag">Git</span><span class="skill-tag">Docker</span><span class="skill-tag">Kubernetes</span><span class="skill-tag">NumPy</span><span class="skill-tag">Pandas</span><span class="skill-tag">OpenCV</span></p>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Banking Automation System</h3>
+      <p class="muted">Python, Tkinter, SQLite, OOPs</p>
+      <p>Designed a real-world banking system supporting deposits, withdrawals, fund transfers, admin controls,
+         and secure multi-user access while handling 100+ simulated transactions.</p>
+    </div>
+    <div class="card">
+      <h3>Smart Voting System</h3>
+      <p class="muted">HTML, CSS, JS, Python, OpenCV, Firebase</p>
+      <p>Developed a secure voting platform using facial recognition ensuring data integrity, authenticity,
+         and reducing manual oversight by 70%.</p>
+    </div>
+    <div class="card">
+      <h3>Student Result Management System</h3>
+      <p class="muted">Python, Tkinter, SQLite</p>
+      <p>Built a modular system managing 500+ student records with secure access, real-time updates, and
+         high data integrity.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Software Developer Intern – Infosys</h3>
+    <p class="muted">July 2025 – Present | Chandigarh (In-Office)</p>
+    <p>Working on enterprise-level backend development using Java and collaborating with cross-functional teams
+       to deliver scalable and maintainable software solutions.</p>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>B.Tech – Computer Science & Engineering</h3>
+    <p class="muted">Babu Banarasi Das Institute of Technology & Management, Lucknow (2020–2024)</p>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Contact</h2>
+  <p>Email: <strong>anujsinghg.pbh@gmail.com</strong></p>
+  <p>Phone: <strong>9569982432</strong></p>
+  <p>LinkedIn | GitHub</p>
+</section>
+
+<footer>
+  <p>© 2026 Anuj Singh • Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  window.addEventListener('scroll', () => {
+    reveals.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      const visible = window.innerHeight - 100;
+      if (top < visible) el.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
